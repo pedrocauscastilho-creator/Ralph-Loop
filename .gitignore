@@ -1,0 +1,12 @@
+# Dados brutos do SINISA e saídas geradas (não versionar dados)
+dados/
+saida/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
