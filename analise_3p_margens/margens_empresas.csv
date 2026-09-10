@@ -1,0 +1,245 @@
+empresa,ano,margem_bruta_pct,flag
+MercadoLibre,2005,78.7,E
+MercadoLibre,2006,78.0,E
+MercadoLibre,2007,78.7,R
+MercadoLibre,2008,78.7,R
+MercadoLibre,2009,78.5,R
+MercadoLibre,2010,78.9,R
+MercadoLibre,2011,76.3,R
+MercadoLibre,2012,74.6,R
+MercadoLibre,2013,73.0,R
+MercadoLibre,2014,70.9,R
+MercadoLibre,2015,64.8,R
+MercadoLibre,2016,61.9,R
+MercadoLibre,2017,52.4,R
+MercadoLibre,2018,48.2,R
+MercadoLibre,2019,47.9,R
+MercadoLibre,2020,42.9,R
+MercadoLibre,2021,42.7,R
+MercadoLibre,2022,48.9,R
+MercadoLibre,2023,50.5,R
+MercadoLibre,2024,46.1,R
+MercadoLibre,2025,44.5,R
+Amazon (ex-AWS),2005,24.02,D
+Amazon (ex-AWS),2006,22.2,D
+Amazon (ex-AWS),2007,21.38,D
+Amazon (ex-AWS),2008,20.83,D
+Amazon (ex-AWS),2009,20.79,D
+Amazon (ex-AWS),2010,20.13,D
+Amazon (ex-AWS),2011,20.17,D
+Amazon (ex-AWS),2012,22.1,D
+Amazon (ex-AWS),2013,24.06,R
+Amazon (ex-AWS),2014,25.6,R
+Amazon (ex-AWS),2015,27.72,R
+Amazon (ex-AWS),2016,28.69,R
+Amazon (ex-AWS),2017,30.22,R
+Amazon (ex-AWS),2018,32.85,R
+Amazon (ex-AWS),2019,32.57,R
+Amazon (ex-AWS),2020,31.52,R
+Amazon (ex-AWS),2021,33.19,R
+Amazon (ex-AWS),2022,33.43,R
+Amazon (ex-AWS),2023,37.04,R
+Amazon (ex-AWS),2024,38.48,R
+Amazon (ex-AWS),2025,39.41,R
+Walmex,2005,21.8,E
+Walmex,2006,22.0,E
+Walmex,2007,22.1,E
+Walmex,2008,21.9,E
+Walmex,2009,22.0,E
+Walmex,2010,22.2,E
+Walmex,2011,22.3,E
+Walmex,2012,22.3,E
+Walmex,2013,22.2,E
+Walmex,2014,22.2,E
+Walmex,2015,22.2,E
+Walmex,2016,22.4,E
+Walmex,2017,22.6,E
+Walmex,2018,22.8,E
+Walmex,2019,23.0,E
+Walmex,2020,23.0,E
+Walmex,2021,23.3,E
+Walmex,2022,23.6,E
+Walmex,2023,23.9,E
+Walmex,2024,24.1,R
+Walmex,2025,24.1,R
+Liverpool,2005,39.5,E
+Liverpool,2006,39.8,E
+Liverpool,2007,40.0,E
+Liverpool,2008,39.5,E
+Liverpool,2009,39.2,E
+Liverpool,2010,39.5,E
+Liverpool,2011,39.7,E
+Liverpool,2012,40.0,E
+Liverpool,2013,40.2,E
+Liverpool,2014,40.4,E
+Liverpool,2015,40.7,E
+Liverpool,2016,40.7,E
+Liverpool,2017,40.3,E
+Liverpool,2018,40.5,E
+Liverpool,2019,40.8,E
+Liverpool,2020,38.6,E
+Liverpool,2021,39.8,E
+Liverpool,2022,40.6,E
+Liverpool,2023,40.3,R
+Liverpool,2024,39.1,R
+Liverpool,2025,39.4,R
+Falabella,2005,36.5,E
+Falabella,2006,36.8,E
+Falabella,2007,36.5,E
+Falabella,2008,36.0,E
+Falabella,2009,36.8,E
+Falabella,2010,37.5,E
+Falabella,2011,37.8,E
+Falabella,2012,38.0,E
+Falabella,2013,38.2,E
+Falabella,2014,38.0,E
+Falabella,2015,38.3,E
+Falabella,2016,38.5,E
+Falabella,2017,38.6,E
+Falabella,2018,38.8,E
+Falabella,2019,39.2,E
+Falabella,2020,37.5,E
+Falabella,2021,40.0,E
+Falabella,2022,37.5,E
+Falabella,2023,39.0,R
+Falabella,2024,40.5,R
+Falabella,2025,40.7,R
+Ripley,2005,33.5,E
+Ripley,2006,34.0,E
+Ripley,2007,34.0,E
+Ripley,2008,33.0,E
+Ripley,2009,33.5,E
+Ripley,2010,35.0,E
+Ripley,2011,35.5,E
+Ripley,2012,35.0,E
+Ripley,2013,35.2,E
+Ripley,2014,35.5,E
+Ripley,2015,36.0,E
+Ripley,2016,36.5,E
+Ripley,2017,36.8,E
+Ripley,2018,36.5,E
+Ripley,2019,36.0,E
+Ripley,2020,32.5,E
+Ripley,2021,35.5,E
+Ripley,2022,33.5,E
+Ripley,2023,34.3,R
+Ripley,2024,36.9,R
+Ripley,2025,37.3,R
+Cencosud,2005,27.2,E
+Cencosud,2006,27.5,E
+Cencosud,2007,27.8,E
+Cencosud,2008,27.5,E
+Cencosud,2009,28.0,E
+Cencosud,2010,28.4,E
+Cencosud,2011,28.3,E
+Cencosud,2012,28.2,E
+Cencosud,2013,28.4,E
+Cencosud,2014,28.5,E
+Cencosud,2015,28.6,E
+Cencosud,2016,28.7,E
+Cencosud,2017,28.6,E
+Cencosud,2018,28.5,E
+Cencosud,2019,28.6,E
+Cencosud,2020,28.8,E
+Cencosud,2021,29.6,E
+Cencosud,2022,29.8,E
+Cencosud,2023,29.0,E
+Cencosud,2024,29.0,E
+Cencosud,2025,29.2,R
+Grupo Éxito,2005,23.5,E
+Grupo Éxito,2006,23.8,E
+Grupo Éxito,2007,24.0,E
+Grupo Éxito,2008,24.2,E
+Grupo Éxito,2009,24.5,E
+Grupo Éxito,2010,24.8,E
+Grupo Éxito,2011,25.0,E
+Grupo Éxito,2012,25.2,E
+Grupo Éxito,2013,25.0,E
+Grupo Éxito,2014,24.8,E
+Grupo Éxito,2015,25.4,E
+Grupo Éxito,2016,25.2,E
+Grupo Éxito,2017,24.5,E
+Grupo Éxito,2018,24.8,E
+Grupo Éxito,2019,25.1,E
+Grupo Éxito,2020,24.2,E
+Grupo Éxito,2021,24.5,E
+Grupo Éxito,2022,24.4,E
+Grupo Éxito,2023,24.6,E
+Grupo Éxito,2024,24.1,R
+Grupo Éxito,2025,24.0,E
+Magazine Luiza,2011,29.0,E
+Magazine Luiza,2012,28.4,E
+Magazine Luiza,2013,27.9,E
+Magazine Luiza,2014,29.2,E
+Magazine Luiza,2015,28.8,E
+Magazine Luiza,2016,30.6,E
+Magazine Luiza,2017,29.7,E
+Magazine Luiza,2018,29.4,E
+Magazine Luiza,2019,27.7,E
+Magazine Luiza,2020,26.4,E
+Magazine Luiza,2021,26.0,E
+Magazine Luiza,2022,27.4,E
+Magazine Luiza,2023,29.4,E
+Magazine Luiza,2024,30.7,D
+Magazine Luiza,2025,30.7,D
+Via/Casas Bahia,2013,28.9,E
+Via/Casas Bahia,2014,30.3,E
+Via/Casas Bahia,2015,31.0,E
+Via/Casas Bahia,2016,30.9,E
+Via/Casas Bahia,2017,30.7,E
+Via/Casas Bahia,2018,30.2,E
+Via/Casas Bahia,2019,30.5,E
+Via/Casas Bahia,2020,30.3,E
+Via/Casas Bahia,2021,31.0,E
+Via/Casas Bahia,2022,30.4,E
+Via/Casas Bahia,2023,27.9,R
+Via/Casas Bahia,2024,29.3,D
+Via/Casas Bahia,2025,30.5,R
+B2W Digital,2007,26.5,E
+B2W Digital,2008,26.0,E
+B2W Digital,2009,25.8,E
+B2W Digital,2010,25.5,E
+B2W Digital,2011,24.9,E
+B2W Digital,2012,24.3,E
+B2W Digital,2013,24.2,E
+B2W Digital,2014,24.5,E
+B2W Digital,2015,25.2,D
+B2W Digital,2016,26.2,D
+B2W Digital,2017,28.5,E
+B2W Digital,2018,30.8,E
+B2W Digital,2019,32.2,R
+B2W Digital,2020,32.9,R
+Dafiti/GFG LatAm,2019,40.5,D
+Dafiti/GFG LatAm,2020,39.8,E
+Dafiti/GFG LatAm,2021,41.5,E
+Dafiti/GFG LatAm,2022,42.0,D
+Dafiti/GFG LatAm,2023,42.5,E
+Dafiti/GFG LatAm,2024,43.0,D
+Dafiti/GFG LatAm,2025,44.0,R
+Netshoes,2014,32.0,E
+Netshoes,2015,31.0,E
+Netshoes,2016,31.6,R
+Netshoes,2017,31.6,R
+Netshoes,2018,28.5,E
+Cnova Brasil,2013,14.5,E
+Cnova Brasil,2014,13.9,E
+Cnova Brasil,2015,12.4,E
+Mobly,2019,44.1,E
+Mobly,2020,46.5,E
+Mobly,2021,40.9,E
+Mobly,2022,41.8,E
+Mobly,2023,43.4,D
+Mobly,2024,46.2,R
+Westwing Brasil,2019,44.0,E
+Westwing Brasil,2020,47.6,E
+Westwing Brasil,2021,45.2,E
+Westwing Brasil,2022,41.9,E
+Westwing Brasil,2023,44.3,E
+Westwing Brasil,2024,50.3,E
+Westwing Brasil,2025,52.5,D
+Enjoei,2020,60.0,E
+Enjoei,2021,45.0,E
+Enjoei,2022,34.6,D
+Enjoei,2023,49.9,D
+Enjoei,2024,55.6,D
+Enjoei,2025,55.7,R
